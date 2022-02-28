@@ -1,7 +1,5 @@
 # swift\_getFunctionTypeMetadata(\_:\_:\_:\_:)
 
-/ Metadata \*swift\_getFunctionTypeMetadata(unsigned long flags, const Metadata \*\*parameters, const uint32\_t \*parameterFlags, const Metadata \*result);
-
 ``` swift
 @_silgen_name("swift_getFunctionTypeMetadata")
 public func swift_getFunctionTypeMetadata(

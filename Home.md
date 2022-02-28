@@ -264,5 +264,4 @@
     Fetch a uniqued metadata for an existential type.
   - [swift\_getForeignTypeMetadata(\_:​)](https://github.com/0x41c/Bridge/wiki/swift_getForeignTypeMetadata\(__\)):
     Fetch a unique type metadata object for a foreign type.
-  - [swift\_getFunctionTypeMetadata(*:​*:​\_:​\_:​)](https://github.com/0x41c/Bridge/wiki/swift_getFunctionTypeMetadata\(________\)):
-    / Metadata \*swift\_getFunctionTypeMetadata(unsigned long flags, const Metadata \*\*parameters, const uint32\_t \*parameterFlags, const Metadata \*result);
+  - [swift\_getFunctionTypeMetadata(\_:​\_:​\_:​\_:​)](https://github.com/0x41c/Bridge/wiki/swift_getFunctionTypeMetadata\(________\))
