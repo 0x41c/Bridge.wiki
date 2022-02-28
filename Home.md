@@ -1,25 +1,7 @@
 # Types
 
-  - [ClassMetadata](https://github.com/0x41c/Bridge/wiki/ClassMetadata)
-  - [ClassMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/ClassMetadata_InternalRepresentation)
-  - [EnumMetadata](https://github.com/0x41c/Bridge/wiki/EnumMetadata)
-  - [EnumMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/EnumMetadata_InternalRepresentation)
-  - [FunctionMetadata](https://github.com/0x41c/Bridge/wiki/FunctionMetadata)
-  - [FunctionMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/FunctionMetadata_InternalRepresentation)
-  - [ProtocolMetadata](https://github.com/0x41c/Bridge/wiki/ProtocolMetadata)
-  - [ProtocolMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/ProtocolMetadata_InternalRepresentation)
-  - [StructMetadata](https://github.com/0x41c/Bridge/wiki/StructMetadata)
-  - [StructMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/StructMetadata_InternalRepresentation)
-  - [TupleMetadata](https://github.com/0x41c/Bridge/wiki/TupleMetadata)
-  - [TupleMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/TupleMetadata_InternalRepresentation)
-  - [TupleMetadata.TupleElement](https://github.com/0x41c/Bridge/wiki/TupleMetadata_TupleElement)
   - [RuntimeModifiableBuilder](https://github.com/0x41c/Bridge/wiki/RuntimeModifiableBuilder):
     A type to create a RuntimeModifiable from.
-  - [ProxiedRuntimeModifiable](https://github.com/0x41c/Bridge/wiki/ProxiedRuntimeModifiable):
-    A structure that takes any other structure and allows the dynamic get/set of it's stored properties
-  - [\_EachFieldOptions](https://github.com/0x41c/Bridge/wiki/_EachFieldOptions):
-    Internal bit mask for determining options passed into the other
-    internal function, ` _forEachFieldWithKeyPath`
 
 # Protocols
 
@@ -36,8 +18,6 @@
 
 # Global Functions
 
-  - [\_forEachFieldWithKeyPath(of:​options:​body:​)](https://github.com/0x41c/Bridge/wiki/_forEachFieldWithKeyPath\(of_options_body_\))
-  - [\_getResilientPointer(\_:​\_:​)](https://github.com/0x41c/Bridge/wiki/_getResilientPointer\(____\))
   - [swift\_desanitizeMetadata(\_:​)](https://github.com/0x41c/Bridge/wiki/swift_desanitizeMetadata\(__\))
   - [*Block\_copy(*:​)](https://github.com/0x41c/Bridge/wiki/_Block_copy\(__\)):
     Copies an objective-c block given its pointer, then returns
@@ -269,11 +249,3 @@
     Fetch a unique type metadata object for a foreign type.
   - [swift\_getFunctionTypeMetadata(*:​*:​\_:​\_:​)](https://github.com/0x41c/Bridge/wiki/swift_getFunctionTypeMetadata\(________\)):
     / Metadata \*swift\_getFunctionTypeMetadata(unsigned long flags, const Metadata \*\*parameters, const uint32\_t \*parameterFlags, const Metadata \*result);
-  - [swift\_isClassType(\_:​)](https://github.com/0x41c/Bridge/wiki/swift_isClassType\(__\)):
-    Determines whether the provided type is a class type.
-  - [getKeypaths(ofType:​)](https://github.com/0x41c/Bridge/wiki/getKeypaths\(ofType_\)):
-    Gets all the keypaths of a type
-
-# Global Variables
-
-  - [\_mutatingMetadataCache](https://github.com/0x41c/Bridge/wiki/_mutatingMetadataCache)

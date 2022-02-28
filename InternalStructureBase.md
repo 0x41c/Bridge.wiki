@@ -11,12 +11,6 @@ public protocol InternalStructureBase: RuntimeModifiable
 
 ## Default Implementations
 
-### `mutable`
-
-``` swift
-fileprivate var mutable: Bool 
-```
-
 ### `beginUnsafeMutableAccess()`
 
 Enables mutable access to the underlying memory located

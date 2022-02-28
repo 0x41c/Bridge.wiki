@@ -1,22 +1,7 @@
 <details>
 <summary>Types</summary>
 
-  - [ClassMetadata](https://github.com/0x41c/Bridge/wiki/ClassMetadata)
-  - [ClassMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/ClassMetadata.InternalRepresentation)
-  - [EnumMetadata](https://github.com/0x41c/Bridge/wiki/EnumMetadata)
-  - [EnumMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/EnumMetadata.InternalRepresentation)
-  - [FunctionMetadata](https://github.com/0x41c/Bridge/wiki/FunctionMetadata)
-  - [FunctionMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/FunctionMetadata.InternalRepresentation)
-  - [ProtocolMetadata](https://github.com/0x41c/Bridge/wiki/ProtocolMetadata)
-  - [ProtocolMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/ProtocolMetadata.InternalRepresentation)
-  - [ProxiedRuntimeModifiable](https://github.com/0x41c/Bridge/wiki/ProxiedRuntimeModifiable)
   - [RuntimeModifiableBuilder](https://github.com/0x41c/Bridge/wiki/RuntimeModifiableBuilder)
-  - [StructMetadata](https://github.com/0x41c/Bridge/wiki/StructMetadata)
-  - [StructMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/StructMetadata.InternalRepresentation)
-  - [TupleMetadata](https://github.com/0x41c/Bridge/wiki/TupleMetadata)
-  - [TupleMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/TupleMetadata.InternalRepresentation)
-  - [TupleMetadata.TupleElement](https://github.com/0x41c/Bridge/wiki/TupleMetadata.TupleElement)
-  - [\_EachFieldOptions](https://github.com/0x41c/Bridge/wiki/_EachFieldOptions)
 
 </details>
 
@@ -38,21 +23,11 @@
 </details>
 
 <details>
-<summary>Global Variables</summary>
-
-  - [\_mutatingMetadataCache](https://github.com/0x41c/Bridge/wiki/_mutatingMetadataCache)
-
-</details>
-
-<details>
 <summary>Global Functions</summary>
 
   - [\_Block\_copy(\_:)](https://github.com/0x41c/Bridge/wiki/_Block_copy\(__\))
   - [\_Block\_release(\_:)](https://github.com/0x41c/Bridge/wiki/_Block_release\(__\))
-  - [\_forEachFieldWithKeyPath(of:options:body:)](https://github.com/0x41c/Bridge/wiki/_forEachFieldWithKeyPath\(of_options_body_\))
-  - [\_getResilientPointer(\_:\_:)](https://github.com/0x41c/Bridge/wiki/_getResilientPointer\(____\))
   - [compareTypeContextDescriptors(\_:\_:)](https://github.com/0x41c/Bridge/wiki/compareTypeContextDescriptors\(____\))
-  - [getKeypaths(ofType:)](https://github.com/0x41c/Bridge/wiki/getKeypaths\(ofType_\))
   - [swift\_allocBox(\_:)](https://github.com/0x41c/Bridge/wiki/swift_allocBox\(__\))
   - [swift\_allocObject(\_:\_:\_:)](https://github.com/0x41c/Bridge/wiki/swift_allocObject\(______\))
   - [swift\_allocateGenericClassMetadata(\_:\_:\_:)](https://github.com/0x41c/Bridge/wiki/swift_allocateGenericClassMetadata\(______\))
@@ -125,6 +100,5 @@
   - [swift\_initWithTakeBackToFront(\_:\_:\_:\_:)](https://github.com/0x41c/Bridge/wiki/swift_initWithTakeBackToFront\(________\))
   - [swift\_initWithTakeFrontToBack(\_:\_:\_:\_:)](https://github.com/0x41c/Bridge/wiki/swift_initWithTakeFrontToBack\(________\))
   - [swift\_initWithTakeNoAlias(\_:\_:\_:\_:)](https://github.com/0x41c/Bridge/wiki/swift_initWithTakeNoAlias\(________\))
-  - [swift\_isClassType(\_:)](https://github.com/0x41c/Bridge/wiki/swift_isClassType\(__\))
 
 </details>
