@@ -1,7 +1,7 @@
 # FunctionMetadata
 
 ``` swift
-struct FunctionMetadata: StructureRepresentation 
+public struct FunctionMetadata: StructureRepresentation 
 ```
 
 ## Inheritance
@@ -13,23 +13,5 @@ struct FunctionMetadata: StructureRepresentation
 ### `` `_` ``
 
 ``` swift
-var `_`: UnsafeMutablePointer<InternalRepresentation>
-```
-
-### `kind`
-
-``` swift
-var kind: Int 
-```
-
-### `flags`
-
-``` swift
-var flags: UnsafeRawPointer 
-```
-
-### `argumentVector`
-
-``` swift
-var argumentVector: UnsafeRawPointer 
+public var `_`: UnsafeMutablePointer<InternalRepresentation>
 ```

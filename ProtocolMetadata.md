@@ -1,7 +1,7 @@
 # ProtocolMetadata
 
 ``` swift
-struct ProtocolMetadata: StructureRepresentation 
+public struct ProtocolMetadata: StructureRepresentation 
 ```
 
 ## Inheritance
@@ -13,29 +13,5 @@ struct ProtocolMetadata: StructureRepresentation
 ### `` `_` ``
 
 ``` swift
-var `_`: UnsafeMutablePointer<InternalRepresentation>
-```
-
-### `kind`
-
-``` swift
-var kind: Int 
-```
-
-### `layoutFlags`
-
-``` swift
-var layoutFlags: Int 
-```
-
-### `numberOfProtocols`
-
-``` swift
-var numberOfProtocols: Int 
-```
-
-### `nominalTypeDescriptor`
-
-``` swift
-var nominalTypeDescriptor: UnsafeRawPointer 
+public var `_`: UnsafeMutablePointer<InternalRepresentation>
 ```

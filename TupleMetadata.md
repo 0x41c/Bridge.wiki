@@ -1,7 +1,7 @@
 # TupleMetadata
 
 ``` swift
-struct TupleMetadata: StructureRepresentation 
+public struct TupleMetadata: StructureRepresentation 
 ```
 
 ## Inheritance
@@ -13,29 +13,5 @@ struct TupleMetadata: StructureRepresentation
 ### `` `_` ``
 
 ``` swift
-var `_`: UnsafeMutablePointer<InternalRepresentation>
-```
-
-### `kind`
-
-``` swift
-var kind: Int 
-```
-
-### `numberOfElements`
-
-``` swift
-var numberOfElements: Int 
-```
-
-### `labelsString`
-
-``` swift
-var labelsString: UnsafeMutablePointer<CChar> 
-```
-
-### `elementInfo`
-
-``` swift
-var elementInfo: UnsafeMutableBufferPointer<TupleElement> 
+public var `_`: UnsafeMutablePointer<InternalRepresentation>
 ```

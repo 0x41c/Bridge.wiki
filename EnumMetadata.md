@@ -1,7 +1,7 @@
 # EnumMetadata
 
 ``` swift
-struct EnumMetadata: StructureRepresentation 
+public struct EnumMetadata: StructureRepresentation 
 ```
 
 ## Inheritance
@@ -13,17 +13,5 @@ struct EnumMetadata: StructureRepresentation
 ### `` `_` ``
 
 ``` swift
-var `_`: UnsafeMutablePointer<InternalRepresentation>
-```
-
-### `kind`
-
-``` swift
-var kind: Int 
-```
-
-### `nominalTypeDescriptor`
-
-``` swift
-var nominalTypeDescriptor: UnsafeRawPointer 
+public var `_`: UnsafeMutablePointer<InternalRepresentation>
 ```

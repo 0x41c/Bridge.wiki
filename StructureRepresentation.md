@@ -43,17 +43,6 @@ The type that the metadata represents.
 var type: Any.Type 
 ```
 
-### init(\`\_\`:​)
-
-Initializes the representation of the metadata with a pointer
-to it that is bound to the `MetadataStructure` associated type.
-
-``` swift
-init(`_`: UnsafeMutablePointer<InternalRepresentation>)
-```
-
-  - \_: The pointer to the metadata that has been bound to `MetadataStructure`.
-
 ### init(withType:​)
 
 Initializes the representation of the metadata with the type it's

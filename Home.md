@@ -1,5 +1,18 @@
 # Types
 
+  - [ClassMetadata](https://github.com/0x41c/Bridge/wiki/ClassMetadata)
+  - [ClassMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/ClassMetadata_InternalRepresentation)
+  - [EnumMetadata](https://github.com/0x41c/Bridge/wiki/EnumMetadata)
+  - [EnumMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/EnumMetadata_InternalRepresentation)
+  - [FunctionMetadata](https://github.com/0x41c/Bridge/wiki/FunctionMetadata)
+  - [FunctionMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/FunctionMetadata_InternalRepresentation)
+  - [ProtocolMetadata](https://github.com/0x41c/Bridge/wiki/ProtocolMetadata)
+  - [ProtocolMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/ProtocolMetadata_InternalRepresentation)
+  - [StructMetadata](https://github.com/0x41c/Bridge/wiki/StructMetadata)
+  - [StructMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/StructMetadata_InternalRepresentation)
+  - [TupleMetadata](https://github.com/0x41c/Bridge/wiki/TupleMetadata)
+  - [TupleMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/TupleMetadata_InternalRepresentation)
+  - [TupleMetadata.TupleElement](https://github.com/0x41c/Bridge/wiki/TupleMetadata_TupleElement)
   - [RuntimeModifiableBuilder](https://github.com/0x41c/Bridge/wiki/RuntimeModifiableBuilder):
     A type to create a RuntimeModifiable from.
 
@@ -18,7 +31,11 @@
 
 # Global Functions
 
-  - [swift\_desanitizeMetadata(\_:​)](https://github.com/0x41c/Bridge/wiki/swift_desanitizeMetadata\(__\))
+  - [swift\_desanitizeMetadata(\_:​)](https://github.com/0x41c/Bridge/wiki/swift_desanitizeMetadata\(__\)):
+    Given some metadata, this will pass it through a cast in C++
+    to give back a pointer to the metadata, and allow it to by bound to
+    a custom type. This allows asan to be happy about reading what could
+    potentially be out of bounds memory.
   - [*Block\_copy(*:​)](https://github.com/0x41c/Bridge/wiki/_Block_copy\(__\)):
     Copies an objective-c block given its pointer, then returns
     the block back to the caller. This can be used to take a compile

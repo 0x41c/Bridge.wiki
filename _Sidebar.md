@@ -1,7 +1,20 @@
 <details>
 <summary>Types</summary>
 
+  - [ClassMetadata](https://github.com/0x41c/Bridge/wiki/ClassMetadata)
+  - [ClassMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/ClassMetadata.InternalRepresentation)
+  - [EnumMetadata](https://github.com/0x41c/Bridge/wiki/EnumMetadata)
+  - [EnumMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/EnumMetadata.InternalRepresentation)
+  - [FunctionMetadata](https://github.com/0x41c/Bridge/wiki/FunctionMetadata)
+  - [FunctionMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/FunctionMetadata.InternalRepresentation)
+  - [ProtocolMetadata](https://github.com/0x41c/Bridge/wiki/ProtocolMetadata)
+  - [ProtocolMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/ProtocolMetadata.InternalRepresentation)
   - [RuntimeModifiableBuilder](https://github.com/0x41c/Bridge/wiki/RuntimeModifiableBuilder)
+  - [StructMetadata](https://github.com/0x41c/Bridge/wiki/StructMetadata)
+  - [StructMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/StructMetadata.InternalRepresentation)
+  - [TupleMetadata](https://github.com/0x41c/Bridge/wiki/TupleMetadata)
+  - [TupleMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/TupleMetadata.InternalRepresentation)
+  - [TupleMetadata.TupleElement](https://github.com/0x41c/Bridge/wiki/TupleMetadata.TupleElement)
 
 </details>
 
