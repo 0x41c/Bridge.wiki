@@ -15,3 +15,15 @@ public struct EnumMetadata: StructureRepresentation
 ``` swift
 public var `_`: UnsafeMutablePointer<InternalRepresentation>
 ```
+
+### `kind`
+
+``` swift
+public var kind: Int 
+```
+
+### `nominalTypeDescriptor`
+
+``` swift
+public var nominalTypeDescriptor: UnsafeRawPointer 
+```

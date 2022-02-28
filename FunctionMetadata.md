@@ -15,3 +15,21 @@ public struct FunctionMetadata: StructureRepresentation
 ``` swift
 public var `_`: UnsafeMutablePointer<InternalRepresentation>
 ```
+
+### `kind`
+
+``` swift
+public var kind: Int 
+```
+
+### `flags`
+
+``` swift
+public var flags: UnsafeRawPointer 
+```
+
+### `argumentVector`
+
+``` swift
+public var argumentVector: UnsafeRawPointer 
+```

@@ -15,3 +15,27 @@ public struct ProtocolMetadata: StructureRepresentation
 ``` swift
 public var `_`: UnsafeMutablePointer<InternalRepresentation>
 ```
+
+### `kind`
+
+``` swift
+public var kind: Int 
+```
+
+### `layoutFlags`
+
+``` swift
+public var layoutFlags: Int 
+```
+
+### `numberOfProtocols`
+
+``` swift
+public var numberOfProtocols: Int 
+```
+
+### `nominalTypeDescriptor`
+
+``` swift
+public var nominalTypeDescriptor: UnsafeRawPointer 
+```
