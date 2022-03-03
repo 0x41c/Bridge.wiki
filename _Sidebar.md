@@ -40,7 +40,6 @@
 
   - [\_Block\_copy(\_:)](https://github.com/0x41c/Bridge/wiki/_Block_copy\(__\))
   - [\_Block\_release(\_:)](https://github.com/0x41c/Bridge/wiki/_Block_release\(__\))
-  - [compareTypeContextDescriptors(\_:\_:)](https://github.com/0x41c/Bridge/wiki/compareTypeContextDescriptors\(____\))
   - [swift\_allocBox(\_:)](https://github.com/0x41c/Bridge/wiki/swift_allocBox\(__\))
   - [swift\_allocObject(\_:\_:\_:)](https://github.com/0x41c/Bridge/wiki/swift_allocObject\(______\))
   - [swift\_allocateGenericClassMetadata(\_:\_:\_:)](https://github.com/0x41c/Bridge/wiki/swift_allocateGenericClassMetadata\(______\))
@@ -60,6 +59,7 @@
   - [swift\_bridgeObjectRetain\_n(\_:\_:)](https://github.com/0x41c/Bridge/wiki/swift_bridgeObjectRetain_n\(____\))
   - [swift\_bridgeRelease(\_:)](https://github.com/0x41c/Bridge/wiki/swift_bridgeRelease\(__\))
   - [swift\_checkMetadataState(\_:\_:)](https://github.com/0x41c/Bridge/wiki/swift_checkMetadataState\(____\))
+  - [swift\_compareTypeContextDescriptors(\_:\_:)](https://github.com/0x41c/Bridge/wiki/swift_compareTypeContextDescriptors\(____\))
   - [swift\_conformsToProtocol(\_:\_:)](https://github.com/0x41c/Bridge/wiki/swift_conformsToProtocol\(____\))
   - [swift\_continuation\_await(\_:)](https://github.com/0x41c/Bridge/wiki/swift_continuation_await\(__\))
   - [swift\_continuation\_init(\_:\_:)](https://github.com/0x41c/Bridge/wiki/swift_continuation_init\(____\))

@@ -145,7 +145,7 @@
     Wraps and initializes the request object with a structure
     containing a range of functions available for getting the
     `MetadataResponse`'s for the required metadata.
-  - [compareTypeContextDescriptors(*:​*:​)](https://github.com/0x41c/Bridge/wiki/compareTypeContextDescriptors\(____\)):
+  - [swift\_compareTypeContextDescriptors(*:​*:​)](https://github.com/0x41c/Bridge/wiki/swift_compareTypeContextDescriptors\(____\)):
     By comparing multiple features of a type descriptor such as pointer
     equality, being null, uniqueness, kinds, and parents, it determines
     whether they are the same and/or describe the same type context.
