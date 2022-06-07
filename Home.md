@@ -1,7 +1,16 @@
 # Types
 
+  - [ContextDescriptor.Kind](https://github.com/0x41c/Bridge/wiki/ContextDescriptor_Kind)
+  - [TypeMetatadaKind](https://github.com/0x41c/Bridge/wiki/TypeMetatadaKind)
   - [ClassMetadata](https://github.com/0x41c/Bridge/wiki/ClassMetadata)
   - [ClassMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/ClassMetadata_InternalRepresentation)
+  - [ClassDescriptor](https://github.com/0x41c/Bridge/wiki/ClassDescriptor)
+  - [ClassDescriptor.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/ClassDescriptor_InternalRepresentation)
+  - [ContextDescriptor](https://github.com/0x41c/Bridge/wiki/ContextDescriptor)
+  - [ContextDescriptor.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/ContextDescriptor_InternalRepresentation)
+  - [ContextDescriptor.Flags](https://github.com/0x41c/Bridge/wiki/ContextDescriptor_Flags)
+  - [TypeDescriptor](https://github.com/0x41c/Bridge/wiki/TypeDescriptor)
+  - [TypeDescriptor.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/TypeDescriptor_InternalRepresentation)
   - [EnumMetadata](https://github.com/0x41c/Bridge/wiki/EnumMetadata)
   - [EnumMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/EnumMetadata_InternalRepresentation)
   - [FunctionMetadata](https://github.com/0x41c/Bridge/wiki/FunctionMetadata)
@@ -13,12 +22,19 @@
   - [TupleMetadata](https://github.com/0x41c/Bridge/wiki/TupleMetadata)
   - [TupleMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/TupleMetadata_InternalRepresentation)
   - [TupleMetadata.TupleElement](https://github.com/0x41c/Bridge/wiki/TupleMetadata_TupleElement)
+  - [ValueWitnessTable](https://github.com/0x41c/Bridge/wiki/ValueWitnessTable)
+  - [ValueWitnessTable.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/ValueWitnessTable_InternalRepresentation)
+  - [ValueWitnessTable.Flags](https://github.com/0x41c/Bridge/wiki/ValueWitnessTable_Flags)
+  - [PointerAuthentication](https://github.com/0x41c/Bridge/wiki/PointerAuthentication):
+    A namespace for the pointer authentication builtins.
+  - [SignedPointer](https://github.com/0x41c/Bridge/wiki/SignedPointer)
   - [RuntimeModifiableBuilder](https://github.com/0x41c/Bridge/wiki/RuntimeModifiableBuilder):
     A type to create a RuntimeModifiable from.
 
 # Protocols
 
   - [InternalStructureBase](https://github.com/0x41c/Bridge/wiki/InternalStructureBase)
+  - [TypeMetadata](https://github.com/0x41c/Bridge/wiki/TypeMetadata)
   - [AnyRuntimeModifiable](https://github.com/0x41c/Bridge/wiki/AnyRuntimeModifiable):
     A protocol to which all `RuntimeModifiable` structures conform
   - [RuntimeModifiable](https://github.com/0x41c/Bridge/wiki/RuntimeModifiable):
@@ -31,11 +47,6 @@
 
 # Global Functions
 
-  - [swift\_desanitizeMetadata(\_:​)](https://github.com/0x41c/Bridge/wiki/swift_desanitizeMetadata\(__\)):
-    Given some metadata, this will pass it through a cast in C++
-    to give back a pointer to the metadata, and allow it to by bound to
-    a custom type. This allows asan to be happy about reading what could
-    potentially be out of bounds memory.
   - [*Block\_copy(*:​)](https://github.com/0x41c/Bridge/wiki/_Block_copy\(__\)):
     Copies an objective-c block given its pointer, then returns
     the block back to the caller. This can be used to take a compile

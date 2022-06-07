@@ -1,12 +1,12 @@
 # TupleMetadata
 
 ``` swift
-public struct TupleMetadata: StructureRepresentation 
+public struct TupleMetadata: TypeMetadata 
 ```
 
 ## Inheritance
 
-[`StructureRepresentation`](https://github.com/0x41c/Bridge/wiki/StructureRepresentation)
+[`TypeMetadata`](https://github.com/0x41c/Bridge/wiki/TypeMetadata)
 
 ## Properties
 
@@ -19,7 +19,7 @@ public var `_`: UnsafeMutablePointer<InternalRepresentation>
 ### `kind`
 
 ``` swift
-public var kind: Int 
+public var kind: TypeMetatadaKind 
 ```
 
 ### `numberOfElements`
@@ -37,5 +37,5 @@ public var labelsString: UnsafeMutablePointer<CChar>
 ### `elementInfo`
 
 ``` swift
-public var elementInfo: UnsafeMutableBufferPointer<TupleElement> 
+public var elementInfo: UnsafeMutablePointer<TupleElement> 
 ```

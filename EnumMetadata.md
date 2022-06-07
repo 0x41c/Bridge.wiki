@@ -1,12 +1,12 @@
 # EnumMetadata
 
 ``` swift
-public struct EnumMetadata: StructureRepresentation 
+public struct EnumMetadata: TypeMetadata 
 ```
 
 ## Inheritance
 
-[`StructureRepresentation`](https://github.com/0x41c/Bridge/wiki/StructureRepresentation)
+[`TypeMetadata`](https://github.com/0x41c/Bridge/wiki/TypeMetadata)
 
 ## Properties
 
@@ -19,11 +19,11 @@ public var `_`: UnsafeMutablePointer<InternalRepresentation>
 ### `kind`
 
 ``` swift
-public var kind: Int 
+public var kind: TypeMetatadaKind 
 ```
 
 ### `nominalTypeDescriptor`
 
 ``` swift
-public var nominalTypeDescriptor: UnsafeRawPointer 
+public var nominalTypeDescriptor: SignedPointer<ContextDescriptor> 
 ```

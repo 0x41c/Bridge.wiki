@@ -1,21 +1,25 @@
 # StructureRepresentation
 
 ``` swift
-public protocol StructureRepresentation 
+public protocol StructureRepresentation: CustomStringConvertible 
 ```
+
+## Inheritance
+
+`CustomStringConvertible`
 
 ## Default Implementations
 
-### `type`
+### `init(withStructure:)`
 
 ``` swift
-var type: Any.Type 
+init(withStructure structure: UnsafeMutablePointer<InternalRepresentation>) 
 ```
 
-### `init(withType:)`
+### `description`
 
 ``` swift
-init(withType _type: Any.Type) 
+var description: String 
 ```
 
 ## Requirements
@@ -34,22 +38,3 @@ is resilient.
 ``` swift
 var `_`: UnsafeMutablePointer<InternalRepresentation> 
 ```
-
-### type
-
-The type that the metadata represents.
-
-``` swift
-var type: Any.Type 
-```
-
-### init(withType:​)
-
-Initializes the representation of the metadata with the type it's
-representing.
-
-``` swift
-init(withType _type: Any.Type)
-```
-
-  - \_type: The type to represent the metadata of.

@@ -1,12 +1,12 @@
 # ProtocolMetadata
 
 ``` swift
-public struct ProtocolMetadata: StructureRepresentation 
+public struct ProtocolMetadata: TypeMetadata 
 ```
 
 ## Inheritance
 
-[`StructureRepresentation`](https://github.com/0x41c/Bridge/wiki/StructureRepresentation)
+[`TypeMetadata`](https://github.com/0x41c/Bridge/wiki/TypeMetadata)
 
 ## Properties
 
@@ -19,7 +19,7 @@ public var `_`: UnsafeMutablePointer<InternalRepresentation>
 ### `kind`
 
 ``` swift
-public var kind: Int 
+public var kind: TypeMetatadaKind 
 ```
 
 ### `layoutFlags`
@@ -37,5 +37,5 @@ public var numberOfProtocols: Int
 ### `nominalTypeDescriptor`
 
 ``` swift
-public var nominalTypeDescriptor: UnsafeRawPointer 
+public var nominalTypeDescriptor: SignedPointer<ContextDescriptor> 
 ```

@@ -1,12 +1,12 @@
 # ClassMetadata
 
 ``` swift
-public struct ClassMetadata: StructureRepresentation 
+public struct ClassMetadata: TypeMetadata 
 ```
 
 ## Inheritance
 
-[`StructureRepresentation`](https://github.com/0x41c/Bridge/wiki/StructureRepresentation)
+[`TypeMetadata`](https://github.com/0x41c/Bridge/wiki/TypeMetadata)
 
 ## Properties
 
@@ -19,7 +19,7 @@ public var `_`: UnsafeMutablePointer<InternalRepresentation>
 ### `kind`
 
 ``` swift
-public var kind: Int 
+public var kind: TypeMetatadaKind 
 ```
 
 ### `superclass`
@@ -99,11 +99,11 @@ public var classObjectAddressPoint: UInt32
 ### `nominalTypeDescriptor`
 
 ``` swift
-public var nominalTypeDescriptor: UnsafeRawPointer 
+public var nominalTypeDescriptor: ContextDescriptor 
 ```
 
 ### `ivarDestroyer`
 
 ``` swift
-public var ivarDestroyer: UnsafeRawPointer 
+public var ivarDestroyer: UnsafeRawPointer? 
 ```

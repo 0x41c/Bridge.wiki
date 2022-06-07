@@ -20,6 +20,12 @@ This exists for the purpose of internal use, but is public for limited use as se
 static var allKeyPaths: [String: PartialKeyPath<Self>] 
 ```
 
+### `allKeyPathsOrdered`
+
+``` swift
+static var allKeyPathsOrdered: [Int: (String, PartialKeyPath<Self>)] 
+```
+
 ### `writableKeyPaths`
 
 ``` swift
@@ -63,6 +69,21 @@ static var allKeyPaths: [String: PartialKeyPath<Self>]
 Every variable marked with `let` or `var` wil be included in this list. However,
 computed variables are not on the list as the API retreiving them doesn't have
 enough metadata to do so.
+
+### allKeyPathsOrdered
+
+An ordered version of all the keypaths belonging to the structure.
+
+``` swift
+static var allKeyPathsOrdered: [Int: (String, PartialKeyPath<Self>)] 
+```
+
+Every variable marked with `let` or `var` wil be included in this list. However,
+computed variables are not on the list as the API retreiving them doesn't have
+enough metadata to do so.
+
+This will represent the order the values were declared in, from the top of the structure
+to the bottom.
 
 ### writableKeyPaths
 

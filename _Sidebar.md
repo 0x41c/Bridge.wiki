@@ -1,20 +1,34 @@
 <details>
 <summary>Types</summary>
 
+  - [ClassDescriptor](https://github.com/0x41c/Bridge/wiki/ClassDescriptor)
+  - [ClassDescriptor.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/ClassDescriptor.InternalRepresentation)
   - [ClassMetadata](https://github.com/0x41c/Bridge/wiki/ClassMetadata)
   - [ClassMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/ClassMetadata.InternalRepresentation)
+  - [ContextDescriptor](https://github.com/0x41c/Bridge/wiki/ContextDescriptor)
+  - [ContextDescriptor.Flags](https://github.com/0x41c/Bridge/wiki/ContextDescriptor.Flags)
+  - [ContextDescriptor.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/ContextDescriptor.InternalRepresentation)
+  - [ContextDescriptor.Kind](https://github.com/0x41c/Bridge/wiki/ContextDescriptor.Kind)
   - [EnumMetadata](https://github.com/0x41c/Bridge/wiki/EnumMetadata)
   - [EnumMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/EnumMetadata.InternalRepresentation)
   - [FunctionMetadata](https://github.com/0x41c/Bridge/wiki/FunctionMetadata)
   - [FunctionMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/FunctionMetadata.InternalRepresentation)
+  - [PointerAuthentication](https://github.com/0x41c/Bridge/wiki/PointerAuthentication)
   - [ProtocolMetadata](https://github.com/0x41c/Bridge/wiki/ProtocolMetadata)
   - [ProtocolMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/ProtocolMetadata.InternalRepresentation)
   - [RuntimeModifiableBuilder](https://github.com/0x41c/Bridge/wiki/RuntimeModifiableBuilder)
+  - [SignedPointer](https://github.com/0x41c/Bridge/wiki/SignedPointer)
   - [StructMetadata](https://github.com/0x41c/Bridge/wiki/StructMetadata)
   - [StructMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/StructMetadata.InternalRepresentation)
   - [TupleMetadata](https://github.com/0x41c/Bridge/wiki/TupleMetadata)
   - [TupleMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/TupleMetadata.InternalRepresentation)
   - [TupleMetadata.TupleElement](https://github.com/0x41c/Bridge/wiki/TupleMetadata.TupleElement)
+  - [TypeDescriptor](https://github.com/0x41c/Bridge/wiki/TypeDescriptor)
+  - [TypeDescriptor.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/TypeDescriptor.InternalRepresentation)
+  - [TypeMetatadaKind](https://github.com/0x41c/Bridge/wiki/TypeMetatadaKind)
+  - [ValueWitnessTable](https://github.com/0x41c/Bridge/wiki/ValueWitnessTable)
+  - [ValueWitnessTable.Flags](https://github.com/0x41c/Bridge/wiki/ValueWitnessTable.Flags)
+  - [ValueWitnessTable.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/ValueWitnessTable.InternalRepresentation)
 
 </details>
 
@@ -25,6 +39,7 @@
   - [InternalStructureBase](https://github.com/0x41c/Bridge/wiki/InternalStructureBase)
   - [RuntimeModifiable](https://github.com/0x41c/Bridge/wiki/RuntimeModifiable)
   - [StructureRepresentation](https://github.com/0x41c/Bridge/wiki/StructureRepresentation)
+  - [TypeMetadata](https://github.com/0x41c/Bridge/wiki/TypeMetadata)
 
 </details>
 
@@ -76,7 +91,6 @@
   - [swift\_defaultActor\_destroy(\_:)](https://github.com/0x41c/Bridge/wiki/swift_defaultActor_destroy\(__\))
   - [swift\_defaultActor\_initialize(\_:)](https://github.com/0x41c/Bridge/wiki/swift_defaultActor_initialize\(__\))
   - [swift\_deletedMethodError()](https://github.com/0x41c/Bridge/wiki/swift_deletedMethodError\(\))
-  - [swift\_desanitizeMetadata(\_:)](https://github.com/0x41c/Bridge/wiki/swift_desanitizeMetadata\(__\))
   - [swift\_distributedActor\_remote\_initialize(\_:)](https://github.com/0x41c/Bridge/wiki/swift_distributedActor_remote_initialize\(__\))
   - [swift\_dynamicCast(\_:\_:\_:\_:\_:)](https://github.com/0x41c/Bridge/wiki/swift_dynamicCast\(__________\))
   - [swift\_dynamicCastClass(\_:\_:)](https://github.com/0x41c/Bridge/wiki/swift_dynamicCastClass\(____\))
