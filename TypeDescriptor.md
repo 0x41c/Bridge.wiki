@@ -15,3 +15,27 @@ public struct TypeDescriptor: StructureRepresentation
 ``` swift
 public var `_`: UnsafeMutablePointer<InternalRepresentation>
 ```
+
+### `base`
+
+``` swift
+public var base: ContextDescriptor 
+```
+
+### `name`
+
+``` swift
+public var name: String 
+```
+
+### `isReflectable`
+
+``` swift
+public var isReflectable: Bool 
+```
+
+### `typeFlags`
+
+``` swift
+public var typeFlags: Flags 
+```

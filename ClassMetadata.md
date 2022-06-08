@@ -99,7 +99,7 @@ public var classObjectAddressPoint: UInt32
 ### `nominalTypeDescriptor`
 
 ``` swift
-public var nominalTypeDescriptor: ContextDescriptor 
+public var nominalTypeDescriptor: ClassDescriptor 
 ```
 
 ### `ivarDestroyer`

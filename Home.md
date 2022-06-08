@@ -1,6 +1,7 @@
 # Types
 
   - [ContextDescriptor.Kind](https://github.com/0x41c/Bridge/wiki/ContextDescriptor_Kind)
+  - [TypeDescriptor.TypeReferenceKind](https://github.com/0x41c/Bridge/wiki/TypeDescriptor_TypeReferenceKind)
   - [TypeMetatadaKind](https://github.com/0x41c/Bridge/wiki/TypeMetatadaKind)
   - [ClassMetadata](https://github.com/0x41c/Bridge/wiki/ClassMetadata)
   - [ClassMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/ClassMetadata_InternalRepresentation)
@@ -11,6 +12,7 @@
   - [ContextDescriptor.Flags](https://github.com/0x41c/Bridge/wiki/ContextDescriptor_Flags)
   - [TypeDescriptor](https://github.com/0x41c/Bridge/wiki/TypeDescriptor)
   - [TypeDescriptor.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/TypeDescriptor_InternalRepresentation)
+  - [TypeDescriptor.Flags](https://github.com/0x41c/Bridge/wiki/TypeDescriptor_Flags)
   - [EnumMetadata](https://github.com/0x41c/Bridge/wiki/EnumMetadata)
   - [EnumMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/EnumMetadata_InternalRepresentation)
   - [FunctionMetadata](https://github.com/0x41c/Bridge/wiki/FunctionMetadata)

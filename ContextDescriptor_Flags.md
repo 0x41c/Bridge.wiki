@@ -41,3 +41,15 @@ static let generic
 ``` swift
 public var kind: Kind 
 ```
+
+### `version`
+
+``` swift
+public var version: UInt8 
+```
+
+### `kindSpecificFlags`
+
+``` swift
+var kindSpecificFlags: UInt16 
+```
