@@ -21,3 +21,9 @@ public var `_`: UnsafeMutablePointer<InternalRepresentation>
 ``` swift
 public var flags: Flags 
 ```
+
+### `parent`
+
+``` swift
+public var parent: ContextDescriptor? 
+```

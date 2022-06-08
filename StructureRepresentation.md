@@ -10,11 +10,31 @@ public protocol StructureRepresentation: CustomStringConvertible
 
 ## Default Implementations
 
+### `init(withPointer:)`
+
+Initializes this representation with a raw pointer. This will
+be casted to the representation type.
+
+``` swift
+init(withPointer pointer: UnsafeRawPointer) 
+```
+
+#### Parameters
+
+  - pointer: The pointer to the metadata to represent.
+
 ### `init(withStructure:)`
+
+Initializes this representation with a pointer to the already casted
+metadata representation.
 
 ``` swift
 init(withStructure structure: UnsafeMutablePointer<InternalRepresentation>) 
 ```
+
+#### Parameters
+
+  - structure: The structure to initialize this metadata wrapper with.
 
 ### `description`
 
