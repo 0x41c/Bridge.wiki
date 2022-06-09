@@ -26,6 +26,12 @@ The types VWT located right before the base of the type structure.
 var valueWitnessTable: ValueWitnessTable 
 ```
 
+### `kind`
+
+``` swift
+var kind: TypeMetadataKind 
+```
+
 ### `init(withType:)`
 
 Initializes the representation of the metadata with the type it's

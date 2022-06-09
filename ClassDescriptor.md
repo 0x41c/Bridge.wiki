@@ -1,12 +1,12 @@
 # ClassDescriptor
 
 ``` swift
-public struct ClassDescriptor: StructureRepresentation 
+public struct ClassDescriptor: AnyContextDescriptor, StructureRepresentation 
 ```
 
 ## Inheritance
 
-[`StructureRepresentation`](https://github.com/0x41c/Bridge/wiki/StructureRepresentation)
+[`AnyContextDescriptor`](https://github.com/0x41c/Bridge/wiki/AnyContextDescriptor), [`StructureRepresentation`](https://github.com/0x41c/Bridge/wiki/StructureRepresentation)
 
 ## Properties
 

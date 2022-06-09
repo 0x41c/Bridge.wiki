@@ -16,12 +16,6 @@ public struct ClassMetadata: TypeMetadata
 public var `_`: UnsafeMutablePointer<InternalRepresentation>
 ```
 
-### `kind`
-
-``` swift
-public var kind: TypeMetatadaKind 
-```
-
 ### `superclass`
 
 ``` swift
@@ -57,7 +51,7 @@ public var rodata: UnsafeRawPointer
 ### `flags`
 
 ``` swift
-public var flags: UInt32 
+public var flags: Flags 
 ```
 
 ### `instanceAddressPoint`

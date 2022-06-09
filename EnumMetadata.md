@@ -16,14 +16,8 @@ public struct EnumMetadata: TypeMetadata
 public var `_`: UnsafeMutablePointer<InternalRepresentation>
 ```
 
-### `kind`
-
-``` swift
-public var kind: TypeMetatadaKind 
-```
-
 ### `nominalTypeDescriptor`
 
 ``` swift
-public var nominalTypeDescriptor: SignedPointer<ContextDescriptor> 
+public var nominalTypeDescriptor: EnumDescriptor 
 ```

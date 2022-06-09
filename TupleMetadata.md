@@ -16,12 +16,6 @@ public struct TupleMetadata: TypeMetadata
 public var `_`: UnsafeMutablePointer<InternalRepresentation>
 ```
 
-### `kind`
-
-``` swift
-public var kind: TypeMetatadaKind 
-```
-
 ### `numberOfElements`
 
 ``` swift

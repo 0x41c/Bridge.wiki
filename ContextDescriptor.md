@@ -1,12 +1,12 @@
 # ContextDescriptor
 
 ``` swift
-public struct ContextDescriptor: StructureRepresentation 
+public struct ContextDescriptor: AnyContextDescriptor, StructureRepresentation 
 ```
 
 ## Inheritance
 
-[`StructureRepresentation`](https://github.com/0x41c/Bridge/wiki/StructureRepresentation)
+[`AnyContextDescriptor`](https://github.com/0x41c/Bridge/wiki/AnyContextDescriptor), [`StructureRepresentation`](https://github.com/0x41c/Bridge/wiki/StructureRepresentation)
 
 ## Properties
 
@@ -16,14 +16,8 @@ public struct ContextDescriptor: StructureRepresentation
 public var `_`: UnsafeMutablePointer<InternalRepresentation>
 ```
 
-### `flags`
-
-``` swift
-public var flags: Flags 
-```
-
 ### `parent`
 
 ``` swift
-public var parent: ContextDescriptor? 
+public var parent: AnyContextDescriptor? 
 ```

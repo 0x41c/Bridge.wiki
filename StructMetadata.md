@@ -16,12 +16,6 @@ public struct StructMetadata: TypeMetadata
 public var `_`: UnsafeMutablePointer<InternalRepresentation>
 ```
 
-### `kind`
-
-``` swift
-public var kind: TypeMetatadaKind 
-```
-
 ### `nominalTypeDescriptor`
 
 ``` swift

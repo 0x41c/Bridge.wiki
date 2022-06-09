@@ -16,12 +16,6 @@ public struct ProtocolMetadata: TypeMetadata
 public var `_`: UnsafeMutablePointer<InternalRepresentation>
 ```
 
-### `kind`
-
-``` swift
-public var kind: TypeMetatadaKind 
-```
-
 ### `layoutFlags`
 
 ``` swift

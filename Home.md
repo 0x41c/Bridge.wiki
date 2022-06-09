@@ -2,19 +2,26 @@
 
   - [ContextDescriptor.Kind](https://github.com/0x41c/Bridge/wiki/ContextDescriptor_Kind)
   - [TypeDescriptor.TypeReferenceKind](https://github.com/0x41c/Bridge/wiki/TypeDescriptor_TypeReferenceKind)
-  - [TypeMetatadaKind](https://github.com/0x41c/Bridge/wiki/TypeMetatadaKind)
+  - [ExistentialMetadata.SpecialProtocol](https://github.com/0x41c/Bridge/wiki/ExistentialMetadata_SpecialProtocol)
+  - [TypeMetadataKind](https://github.com/0x41c/Bridge/wiki/TypeMetadataKind)
   - [ClassMetadata](https://github.com/0x41c/Bridge/wiki/ClassMetadata)
   - [ClassMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/ClassMetadata_InternalRepresentation)
+  - [ClassMetadata.Flags](https://github.com/0x41c/Bridge/wiki/ClassMetadata_Flags)
   - [ClassDescriptor](https://github.com/0x41c/Bridge/wiki/ClassDescriptor)
   - [ClassDescriptor.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/ClassDescriptor_InternalRepresentation)
   - [ContextDescriptor](https://github.com/0x41c/Bridge/wiki/ContextDescriptor)
   - [ContextDescriptor.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/ContextDescriptor_InternalRepresentation)
   - [ContextDescriptor.Flags](https://github.com/0x41c/Bridge/wiki/ContextDescriptor_Flags)
+  - [EnumDescriptor](https://github.com/0x41c/Bridge/wiki/EnumDescriptor)
+  - [EnumDescriptor.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/EnumDescriptor_InternalRepresentation)
   - [TypeDescriptor](https://github.com/0x41c/Bridge/wiki/TypeDescriptor)
   - [TypeDescriptor.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/TypeDescriptor_InternalRepresentation)
   - [TypeDescriptor.Flags](https://github.com/0x41c/Bridge/wiki/TypeDescriptor_Flags)
   - [EnumMetadata](https://github.com/0x41c/Bridge/wiki/EnumMetadata)
   - [EnumMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/EnumMetadata_InternalRepresentation)
+  - [ExistentialMetadata](https://github.com/0x41c/Bridge/wiki/ExistentialMetadata)
+  - [ExistentialMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/ExistentialMetadata_InternalRepresentation)
+  - [ExistentialMetadata.Flags](https://github.com/0x41c/Bridge/wiki/ExistentialMetadata_Flags)
   - [FunctionMetadata](https://github.com/0x41c/Bridge/wiki/FunctionMetadata)
   - [FunctionMetadata.InternalRepresentation](https://github.com/0x41c/Bridge/wiki/FunctionMetadata_InternalRepresentation)
   - [ProtocolMetadata](https://github.com/0x41c/Bridge/wiki/ProtocolMetadata)
@@ -36,6 +43,7 @@
 # Protocols
 
   - [InternalStructureBase](https://github.com/0x41c/Bridge/wiki/InternalStructureBase)
+  - [AnyContextDescriptor](https://github.com/0x41c/Bridge/wiki/AnyContextDescriptor)
   - [TypeMetadata](https://github.com/0x41c/Bridge/wiki/TypeMetadata)
   - [AnyRuntimeModifiable](https://github.com/0x41c/Bridge/wiki/AnyRuntimeModifiable):
     A protocol to which all `RuntimeModifiable` structures conform

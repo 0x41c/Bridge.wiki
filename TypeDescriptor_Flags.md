@@ -8,12 +8,20 @@ struct Flags: OptionSet
 
 `OptionSet`
 
+## Initializers
+
+### `init(rawValue:)`
+
+``` swift
+public init(rawValue: UInt64) 
+```
+
 ## Properties
 
 ### `rawValue`
 
 ``` swift
-var rawValue: UInt64
+public var rawValue: UInt64
 ```
 
 ### `hasImportInfo`
