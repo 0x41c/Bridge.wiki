@@ -34,10 +34,10 @@ public var stride: Int
 public var flags: Flags 
 ```
 
-### `_extraInhabitantCount`
+### `extraInhabitantCount`
 
 ``` swift
-public var _extraInhabitantCount: UInt32 
+public var extraInhabitantCount: UInt32 
 ```
 
 ## Methods
@@ -72,6 +72,24 @@ public func initializeWithCopy(
 
 ``` swift
 public func assignWithCopy(
+        _ destination: UnsafeMutableRawPointer,
+        _ source: UnsafeMutableRawPointer
+    ) 
+```
+
+### `initializeWithTake(_:_:)`
+
+``` swift
+public func initializeWithTake(
+        _ destination: UnsafeMutableRawPointer,
+        _ source: UnsafeMutableRawPointer
+    ) 
+```
+
+### `assignWithTake(_:_:)`
+
+``` swift
+public func assignWithTake(
         _ destination: UnsafeMutableRawPointer,
         _ source: UnsafeMutableRawPointer
     ) 

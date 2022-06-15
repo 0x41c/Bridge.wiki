@@ -36,6 +36,14 @@ init(withStructure structure: UnsafeMutablePointer<InternalRepresentation>)
 
   - structure: The structure to initialize this metadata wrapper with.
 
+### `structureSize`
+
+Represents the size of the internal representation.
+
+``` swift
+static var structureSize: Int 
+```
+
 ### `description`
 
 ``` swift

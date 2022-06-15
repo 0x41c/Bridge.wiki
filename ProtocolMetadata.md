@@ -13,7 +13,7 @@ public struct ProtocolMetadata: TypeMetadata
 ### `` `_` ``
 
 ``` swift
-public var `_`: UnsafeMutablePointer<InternalRepresentation>
+public var `_`: UnsafeMutablePointer<MetadataStructure>
 ```
 
 ### `layoutFlags`
@@ -31,5 +31,5 @@ public var numberOfProtocols: Int
 ### `nominalTypeDescriptor`
 
 ``` swift
-public var nominalTypeDescriptor: SignedPointer<ContextDescriptor> 
+public var nominalTypeDescriptor: ProtocolDescriptor 
 ```

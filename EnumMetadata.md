@@ -13,7 +13,7 @@ public struct EnumMetadata: TypeMetadata
 ### `` `_` ``
 
 ``` swift
-public var `_`: UnsafeMutablePointer<InternalRepresentation>
+public var `_`: UnsafeMutablePointer<MetadataStructure>
 ```
 
 ### `nominalTypeDescriptor`

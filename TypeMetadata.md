@@ -28,6 +28,8 @@ var valueWitnessTable: ValueWitnessTable
 
 ### `kind`
 
+The kind of the metadata
+
 ``` swift
 var kind: TypeMetadataKind 
 ```

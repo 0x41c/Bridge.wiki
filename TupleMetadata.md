@@ -13,7 +13,7 @@ public struct TupleMetadata: TypeMetadata
 ### `` `_` ``
 
 ``` swift
-public var `_`: UnsafeMutablePointer<InternalRepresentation>
+public var `_`: UnsafeMutablePointer<MetadataStructure>
 ```
 
 ### `numberOfElements`
@@ -32,4 +32,16 @@ public var labelsString: UnsafeMutablePointer<CChar>
 
 ``` swift
 public var elementInfo: UnsafeMutablePointer<TupleElement> 
+```
+
+### `labels`
+
+``` swift
+public var labels: [String] 
+```
+
+### `elements`
+
+``` swift
+public var elements: [TupleElementMetadata] 
 ```

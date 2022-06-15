@@ -27,17 +27,17 @@ public var rawValue: UInt32
 ### `isSwiftPreStableABI`
 
 ``` swift
-static var isSwiftPreStableABI 
+public static var isSwiftPreStableABI 
 ```
 
 ### `useSwiftRefCounting`
 
 ``` swift
-static var useSwiftRefCounting 
+public static var useSwiftRefCounting 
 ```
 
 ### `hasCustomObjcName`
 
 ``` swift
-static var hasCustomObjcName 
+public static var hasCustomObjcName 
 ```

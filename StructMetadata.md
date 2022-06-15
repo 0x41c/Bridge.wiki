@@ -13,11 +13,11 @@ public struct StructMetadata: TypeMetadata
 ### `` `_` ``
 
 ``` swift
-public var `_`: UnsafeMutablePointer<InternalRepresentation>
+public var `_`: UnsafeMutablePointer<MetadataStructure>
 ```
 
 ### `nominalTypeDescriptor`
 
 ``` swift
-public var nominalTypeDescriptor: SignedPointer<ContextDescriptor> 
+public var nominalTypeDescriptor: StructDescriptor 
 ```
